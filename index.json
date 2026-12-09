@@ -1,0 +1,50 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "MV",
+  "name": "MV"
+ },
+ "at": "2026-12-09T21:12:17Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 17978,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 13912,
+   "bytes": 899785,
+   "south": -0.7691,
+   "north": 5.2354
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 4066,
+   "bytes": 266990,
+   "south": 5.2353,
+   "north": 7.1044
+  }
+ ],
+ "bytes": 1166775,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 43,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 43,
+    "bytes": 4034,
+    "south": -0.6734,
+    "north": 6.8891
+   }
+  ],
+  "bytes": 4034
+ },
+ "repository": "civic-perks-osm-mv",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
