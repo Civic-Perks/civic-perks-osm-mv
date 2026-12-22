@@ -4,28 +4,28 @@
   "iso": "MV",
   "name": "Maldives"
  },
- "at": "2026-12-09T21:12:17Z",
+ "at": "2026-12-22T04:12:20Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 17978,
+ "count": 18062,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 13912,
-   "bytes": 899785,
+   "count": 13907,
+   "bytes": 899754,
    "south": -0.7691,
-   "north": 5.2354
+   "north": 5.2323
   },
   {
    "file": "places/part-0002.json",
-   "count": 4066,
-   "bytes": 266990,
-   "south": 5.2353,
+   "count": 4155,
+   "bytes": 272516,
+   "south": 5.2322,
    "north": 7.1044
   }
  ],
- "bytes": 1166775,
+ "bytes": 1172270,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -36,15 +36,24 @@
    {
     "file": "cities/part-0001.json",
     "count": 43,
-    "bytes": 4034,
+    "bytes": 4040,
     "south": -0.6734,
     "north": 6.8891
    }
   ],
-  "bytes": 4034
+  "bytes": 4040
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T04:12:20Z",
+  "count": 270,
+  "routes": 13,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-mv",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 1281
+ "cells": 1282
 }

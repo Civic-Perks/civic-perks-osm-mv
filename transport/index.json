@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "MV",
+  "name": "Maldives"
+ },
+ "at": "2026-12-22T04:12:20Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 270,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 270,
+   "bytes": 25518,
+   "south": -0.6812,
+   "north": 7.0841
+  }
+ ],
+ "bytes": 25518,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 13,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 13,
+    "bytes": 3795
+   }
+  ],
+  "bytes": 3795,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
